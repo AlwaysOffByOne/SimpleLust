@@ -2,6 +2,8 @@
 
 A minimal World of Warcraft tracker for Bloodlust, Heroism, and equivalent effects.
 
+The add-on declares compatibility with Retail patch 12.1.7.
+
 ## Display States
 
 - **Active** — shows the estimated remaining buff duration.
